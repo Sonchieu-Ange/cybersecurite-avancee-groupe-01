@@ -1,4 +1,6 @@
-Une PME fictive, dénommée CAMEROUN BUSINESS SERVICES (CBS), dispose d'une infrastructure informatique composée de :
+Une PME fictive utilisée dans le cadre pédagogique de ce cours, dénommée CAMEROUN BUSINESS SERVICES (CBS) est une entreprise tech  qui fait dans la 
+prestation de service notamment le developpement logiciel.Elle dispose d'une infrastructure informatique composée de :
+
 	• Un réseau local d'entreprise.
 	• Un serveur Linux.
 	• Un service Web accessible aux utilisateurs.
